@@ -8,18 +8,18 @@ The lab simulates a small business IT support environment, including user accoun
 
 ## Technologies Used
 
-| Technology | Purpose |
-|---|---|
-| Windows Server 2022 | Server infrastructure |
-| Active Directory | Domain and user management |
-| GLPI 12.0.3 | Helpdesk and asset management |
-| Apache 2.4 | Web server |
-| PHP 8.6 | GLPI application environment |
-| MariaDB 12.3 | Database |
-| Fedora 44 | Linux inventory client |
-| GLPI Agent 1.22 | Automated asset inventory |
-| OAuth 2.0 | Agent authentication |
-| Hyper-V | Virtualization platform |
+| Technology          | Purpose                       |
+| ------------------- | ----------------------------- |
+| Windows Server 2022 | Server infrastructure         |
+| Active Directory    | Domain and user management    |
+| GLPI 12.0.3         | Helpdesk and asset management |
+| Apache 2.4          | Web server                    |
+| PHP 8.6             | GLPI application environment  |
+| MariaDB 12.3        | Database                      |
+| Fedora 44           | Linux inventory client        |
+| GLPI Agent 1.22     | Automated asset inventory     |
+| OAuth 2.0           | Agent authentication          |
+| Hyper-V             | Virtualization platform       |
 
 ## Lab Environment
 
@@ -32,6 +32,7 @@ The lab simulates a small business IT support environment, including user accoun
 ## Project Implementation
 
 ### 1. Server Infrastructure
+
 - Deployed Windows Server 2022.
 - Installed and configured Apache, PHP, and MariaDB.
 - Installed GLPI 12.0.3.
@@ -39,6 +40,7 @@ The lab simulates a small business IT support environment, including user accoun
 - Created the helpdesklab.local domain.
 
 ### 2. Active Directory & User Management
+
 - Created employee accounts.
 - Configured account lockout policies.
 - Tested account lockout and account recovery.
@@ -48,13 +50,13 @@ The lab simulates a small business IT support environment, including user accoun
 
 Created and resolved five simulated IT support incidents:
 
-| Category | Support Scenario |
-|---|---|
-| Network | Office Wi-Fi connectivity |
-| Software | Microsoft Word application issue |
-| Account Access | Locked employee account |
-| Hardware | Laptop power issue |
-| Printers | Office printer offline |
+| Category       | Support Scenario                 |
+| -------------- | -------------------------------- |
+| Network        | Office Wi-Fi connectivity        |
+| Software       | Microsoft Word application issue |
+| Account Access | Locked employee account          |
+| Hardware       | Laptop power issue               |
+| Printers       | Office printer offline           |
 
 Each ticket included troubleshooting activities, documented solutions, and closure.
 
@@ -63,6 +65,7 @@ Each ticket included troubleshooting activities, documented solutions, and closu
 Installed GLPI Agent 1.22 on Fedora 44.
 
 Implementation included:
+
 - Installing the agent and required dependencies.
 - Configuring communication with the GLPI server.
 - Enabling inventory authentication.
@@ -102,6 +105,7 @@ The completed lab demonstrates practical experience with:
 Screenshots documenting the implementation and results will be added here.
 
 Planned evidence:
+
 - GLPI dashboard.
 - Active Directory users and domain.
 - Helpdesk ticket management.
