@@ -103,6 +103,19 @@ The completed lab demonstrates practical experience with:
 ## Screenshots
 
 Screenshots documenting the implementation and results will be added here.
+![Active Directory users and domain](02-Active-Directory/user-account.png)
+
+![Account Lockout Policy](02-Active-Directory/account-lockout-policy.png)
+
+![GLPI Users](03-User-Management/glpi-users.png)
+
+![Technician Profile](03-User-Management/technician-profile.png)
+
+![Closed Tickets](04-Ticket-Management/closed-tickets.png)
+
+![Fedora Asset Inventory](05-Asset-Inventory/fedora-asset.png)
+
+![GLPI Agent Running](05-Asset-Inventory/glpi-agent-running.png)
 
 Planned evidence:
 
