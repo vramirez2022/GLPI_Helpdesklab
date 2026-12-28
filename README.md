@@ -103,6 +103,7 @@ The completed lab demonstrates practical experience with:
 ## Screenshots
 
 Screenshots documenting the implementation and results will be added here.
+
 ![Active Directory users and domain](02-Active-Directory/user-account.png)
 
 ![Account Lockout Policy](02-Active-Directory/account-lockout-policy.png)
