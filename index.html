@@ -1,0 +1,277 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>GLPI Helpdesk | IT Operations Lab</title>
+<style>
+:root {
+  --bg: #151515;
+  --panel: #1c1c1c;
+  --panel2: #252525;
+  --blue: #63c0f5;
+  --cyan: #b5e853;
+  --text: #eaeaea;
+  --muted: #b8b8b8;
+  --border: #383838;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: Arial, Helvetica, sans-serif;
+  line-height: 1.7;
+}
+a { color: var(--blue); text-decoration: none; }
+a:hover { color: var(--cyan); }
+header {
+  border-bottom: 1px solid var(--border);
+  background: #101a2c;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+.nav {
+  max-width: 1100px;
+  margin: auto;
+  padding: 15px 22px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+}
+.logo { font-weight: bold; color: white; letter-spacing: 1px; }
+nav { display: flex; flex-wrap: wrap; gap: 18px; font-size: 13px; }
+nav a { color: var(--muted); }
+nav a:hover { color: var(--blue); }
+.container { max-width: 1100px; margin: auto; padding: 0 22px; }
+.hero { padding: 90px 0 65px; }
+.eyebrow {
+  color: var(--cyan);
+  font-size: 12px;
+  letter-spacing: 2px;
+  font-weight: bold;
+}
+h1 { font-size: clamp(34px, 6vw, 56px); line-height: 1.15; margin: 15px 0; }
+h1 span { color: #b5e853; }
+.subtitle { max-width: 720px; color: var(--muted); font-size: 17px; }
+.tags { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 25px; }
+.tag {
+  background: #172a42;
+  border: 1px solid #285071;
+  color: var(--cyan);
+  padding: 6px 12px;
+  border-radius: 5px;
+  font-size: 12px;
+}
+.button {
+  display: inline-block;
+  background: var(--blue);
+  color: #071321;
+  font-weight: bold;
+  padding: 11px 18px;
+  border-radius: 5px;
+  margin: 25px 10px 0 0;
+}
+.button.secondary {
+  background: transparent;
+  color: var(--blue);
+  border: 1px solid var(--blue);
+}
+section { padding: 55px 0; border-top: 1px solid var(--border); }
+.section-label { color: var(--blue); font-size: 12px; letter-spacing: 2px; }
+h2 { font-size: 28px; margin: 8px 0 25px; }
+h2, h3 {
+  color: #b5e853;
+  margin-top: 0;
+}
+p { color: var(--muted); }
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 18px;
+}
+.card {
+  background: var(--panel);
+  border: 1px solid var(--border);
+  border-radius: 9px;
+  padding: 22px;
+}
+.card p { font-size: 14px; margin-bottom: 0; }
+.number { color: var(--blue); font-size: 30px; font-weight: bold; }
+.gallery img {
+  width: 100%;
+  height: 190px;
+  object-fit: contain;
+  background: #0a1220;
+  border: 1px solid var(--border);
+  border-radius: 7px;
+  padding: 5px;
+}
+.gallery figure { margin: 0; }
+.gallery figcaption { color: var(--muted); font-size: 13px; padding-top: 8px; }
+.gallery a { display: block; }
+footer {
+  border-top: 1px solid var(--border);
+  padding: 30px 0;
+  text-align: center;
+  color: var(--muted);
+  font-size: 13px;
+}
+@media(max-width: 650px) {
+  .nav { align-items: flex-start; flex-direction: column; }
+  nav { gap: 12px; }
+  .hero { padding-top: 55px; }
+}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="nav">
+    <div class="logo">IT OPERATIONS / LAB</div>
+    <nav>
+      <a href="#overview">Overview</a>
+      <a href="#infrastructure">Infrastructure</a>
+      <a href="#implementation">Implementation</a>
+      <a href="#screenshots">Evidence</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+<div class="container">
+
+  <div class="hero">
+    <div class="eyebrow">SYSTEMS ADMINISTRATION • HELPDESK • ASSET MANAGEMENT</div>
+    <h1>GLPI Helpdesk &<br><span>IT Asset Management Lab</span></h1>
+    <p class="subtitle">
+      A hands-on enterprise-style IT support environment built to demonstrate
+      Windows Server administration, Active Directory, helpdesk operations,
+      Linux integration, and automated asset inventory.
+    </p>
+    <div class="tags">
+      <span class="tag">Windows Server 2022</span>
+      <span class="tag">Active Directory</span>
+      <span class="tag">GLPI 12.0.3</span>
+      <span class="tag">Fedora 44</span>
+      <span class="tag">Hyper-V</span>
+      <span class="tag">OAuth 2.0</span>
+    </div>
+    <a class="button" href="#screenshots">Explore Lab Evidence</a>
+    <a class="button secondary" href="https://github.com/vramirez2022/GLPI_Helpdesklab">View GitHub Repository</a>
+  </div>
+
+  <section id="overview">
+    <div class="section-label">01 / PROJECT OVERVIEW</div>
+    <h2>Building a Realistic IT Support Environment</h2>
+    <p>
+      This lab simulates a small business IT environment using GLPI as a
+      centralized helpdesk and IT asset management platform. It combines
+      server infrastructure, identity management, ticket workflows, and
+      Linux endpoint inventory.
+    </p>
+    <div class="grid">
+      <div class="card"><div class="number">5</div><h3>Support Tickets</h3><p>Five simulated incidents documented and resolved.</p></div>
+      <div class="card"><div class="number">3</div><h3>GLPI Accounts</h3><p>Administrator, technician, and self-service users.</p></div>
+      <div class="card"><div class="number">1</div><h3>AD User</h3><p>Maria Garcia configured in Active Directory.</p></div>
+      <div class="card"><div class="number">1</div><h3>Linux Asset</h3><p>Fedora endpoint successfully inventoried.</p></div>
+    </div>
+  </section>
+
+  <section id="infrastructure">
+    <div class="section-label">02 / LAB INFRASTRUCTURE</div>
+    <h2>Technology Stack</h2>
+    <div class="grid">
+      <div class="card"><h3>Server Infrastructure</h3><p>Windows Server 2022, Apache 2.4, PHP 8.6, MariaDB 12.3, and GLPI 12.0.3.</p></div>
+      <div class="card"><h3>Identity Management</h3><p>Active Directory Domain Services, helpdesklab.local, and account lockout policy.</p></div>
+      <div class="card"><h3>Linux Endpoint</h3><p>Fedora 44 with GLPI Agent 1.22 for automated inventory collection.</p></div>
+      <div class="card"><h3>Virtualization</h3><p>Hyper-V virtual environment used to host the lab infrastructure.</p></div>
+    </div>
+  </section>
+
+  <section id="implementation">
+    <div class="section-label">03 / TECHNICAL IMPLEMENTATION</div>
+    <h2>What I Built</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>01 — Server Deployment</h3>
+        <p>Installed and configured Apache, PHP, MariaDB, and GLPI on Windows Server 2022.</p>
+      </div>
+      <div class="card">
+        <h3>02 — Active Directory</h3>
+        <p>Configured the helpdesklab.local domain, created Maria's account, and implemented account lockout settings.</p>
+      </div>
+      <div class="card">
+        <h3>03 — Helpdesk Operations</h3>
+        <p>Created GLPI users, technician permissions, ticket categories, and five simulated support incidents.</p>
+      </div>
+      <div class="card">
+        <h3>04 — Asset Inventory</h3>
+        <p>Installed the GLPI Agent on Fedora, configured OAuth client authentication, and confirmed hardware and software inventory.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="screenshots">
+    <div class="section-label">04 / PROJECT EVIDENCE</div>
+    <h2>Implementation Screenshots</h2>
+    <p>Evidence of server configuration, identity management, ticket resolution, and endpoint inventory.</p>
+
+    <h3>Active Directory</h3>
+    <div class="grid gallery">
+      <figure><a href="Active-Directory/user-account.png"><img src="Active-Directory/user-account.png" alt="Active Directory user and domain"></a><figcaption>Active Directory user and domain</figcaption></figure>
+      <figure><a href="Active-Directory/account-lockout-policy.png"><img src="Active-Directory/account-lockout-policy.png" alt="Account lockout policy"></a><figcaption>Account lockout policy</figcaption></figure>
+    </div>
+
+    <h3>GLPI User Management</h3>
+    <div class="grid gallery">
+      <figure><a href="User-Management/glpi-users.png"><img src="User-Management/glpi-users.png" alt="GLPI users"></a><figcaption>GLPI user accounts</figcaption></figure>
+      <figure><a href="User-Management/technician-profile.png"><img src="User-Management/technician-profile.png" alt="Technician profile"></a><figcaption>Technician profile</figcaption></figure>
+    </div>
+
+    <h3>Ticket Management</h3>
+    <div class="grid gallery">
+      <figure><a href="Ticket-Management/closed-tickets.png"><img src="Ticket-Management/closed-tickets.png" alt="Closed helpdesk tickets"></a><figcaption>Resolved helpdesk tickets</figcaption></figure>
+    </div>
+
+    <h3>Fedora Asset Inventory</h3>
+    <div class="grid gallery">
+      <figure><a href="Asset-Inventory/fedora-asset.png"><img src="Asset-Inventory/fedora-asset.png" alt="Fedora asset inventory"></a><figcaption>Fedora asset in GLPI</figcaption></figure>
+      <figure><a href="Asset-Inventory/glpi-agent-running.png"><img src="Asset-Inventory/glpi-agent-running.png" alt="GLPI Agent running on Fedora"></a><figcaption>GLPI Agent service running</figcaption></figure>
+    </div>
+  </section>
+
+  <section>
+    <div class="section-label">05 / PROJECT OUTCOME</div>
+    <h2>Skills Demonstrated</h2>
+    <div class="tags">
+      <span class="tag">Windows Server Administration</span>
+      <span class="tag">Active Directory</span>
+      <span class="tag">User Account Management</span>
+      <span class="tag">Helpdesk Ticketing</span>
+      <span class="tag">Linux Administration</span>
+      <span class="tag">IT Asset Inventory</span>
+      <span class="tag">Troubleshooting</span>
+      <span class="tag">OAuth Authentication</span>
+      <span class="tag">Firewall Configuration</span>
+      <span class="tag">Virtualization</span>
+    </div>
+  </section>
+
+</div>
+</main>
+
+<footer>
+  <div class="container">
+    GLPI Helpdesk & IT Asset Management Lab<br>
+    Hands-on Systems Administration and IT Support Project<br>
+    <a href="https://github.com/vramirez2022/GLPI_Helpdesklab">View Source on GitHub</a>
+  </div>
+</footer>
+
+</body>
+</html>
