@@ -100,23 +100,11 @@ The completed lab demonstrates practical experience with:
 - OAuth authentication.
 - Automated hardware and software inventory.
 
-## Screenshots
+## Live Project Website
 
-Screenshots documenting the implementation and results will be added here.
+## Live Project Website
 
-![Active Directory users and domain](02-Active-Directory/user-account.png)
-
-![Account Lockout Policy](02-Active-Directory/account-lockout-policy.png)
-
-![GLPI Users](03-User-Management/glpi-users.png)
-
-![Technician Profile](03-User-Management/technician-profile.png)
-
-![Closed Tickets](04-Ticket-Management/closed-tickets.png)
-
-![Fedora Asset Inventory](05-Asset-Inventory/fedora-asset.png)
-
-![GLPI Agent Running](05-Asset-Inventory/glpi-agent-running.png)
+[View GLPI Helpdesk Lab Portfolio](https://vramirez2022.github.io/GLPI_Helpdesklab/)
 
 Planned evidence:
 
